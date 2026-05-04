@@ -1,0 +1,7 @@
+project: aimlops_feature_pipeline
+registry: ../data/processed/registry.db
+provider: local
+online_store:
+  type: sqlite
+  path: ../data/processed/online_store.db
+entity_key_serialization_version: 3
